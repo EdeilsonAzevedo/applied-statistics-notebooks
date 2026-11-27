@@ -17,6 +17,8 @@ conclusion. Datasets for lista 3 live in [`dados_lista3/`](dados_lista3/).
 | 06 | [`wald-poisson`](wald-poisson/) | Wald test for a Poisson mean — derivation and simulated type I error ([lista3](lista3%20%281%29.pdf), ex. 7) |
 | 07 | [`filmes-acao-romance`](filmes-acao-romance/) | Action vs. romance IMDb ratings — two-sample Wald test, CIs, association vs. causation ([lista3](lista3%20%281%29.pdf), ex. 8) |
 | 08 | [`pinguins-chinstrap`](pinguins-chinstrap/) | Chinstrap penguins — body mass by sex and a permutation test for bill correlation ([lista3](lista3%20%281%29.pdf), ex. 9) |
+| 09 | [`bootstrap-uniforme`](bootstrap-uniforme/) | Parametric vs. nonparametric bootstrap for the Uniform(0, θ) maximum — confidence intervals and the 0.632 atom ([lista4](lista4_new.pdf), ex. 1) |
+| 10 | [`bootstrap-metodo-delta`](bootstrap-metodo-delta/) | Delta method vs. bootstrap for θ = e^μ — standard errors, CIs and the sampling distribution ([lista4](lista4_new.pdf), ex. 2) |
 
 ## Running locally
 
